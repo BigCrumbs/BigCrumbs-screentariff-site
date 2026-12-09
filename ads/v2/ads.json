@@ -1,5 +1,5 @@
 {
-  "version": 28,
+  "version": 29,
   "rules": { "noRepeatInBreak": true },
   "slotInfo": {
     "primaryInterstitial":    { "name": "Primary Interstitial", "skipChoices": { "15s": [6, 15], "30s+": [6, 15, 30] } },
@@ -8,19 +8,15 @@
   },
   "slots": {
     "primaryInterstitial": [
-      { "type": "admob", "weight": 97, "minBuffer": 30, "platforms": ["android"] },
-      { "id": "derickFlier", "type": "image", "file": "derickleduke_flier.png", "link": "https://beacons.ai/derickleduke", "weight": 1, "minBuffer": 30, "skipAfter": [6, 6], "platforms": ["android"] },
-      { "id": "fastPatch", "type": "image", "file": "fast_patch.jpg", "link": "https://www.thefastpatch.com", "weight": 1, "minBuffer": 30, "skipAfter": [6, 6], "platforms": ["android"] },
-      { "type": "bundled", "id": "stAdvertiseInterstitial", "weight": 1, "minBuffer": 30, "skipAfter": [6, 6], "platforms": ["android"] },
+      { "type": "admob", "weight": 97, "minBuffer": 30 },
+      { "id": "derickFlier", "type": "image", "file": "derickleduke_flier.png", "link": "https://beacons.ai/derickleduke", "weight": 1, "minBuffer": 30, "skipAfter": [6, 6] },
+      { "id": "fastPatch", "type": "image", "file": "fast_patch.jpg", "link": "https://www.thefastpatch.com", "weight": 1, "minBuffer": 30, "skipAfter": [6, 6] },
+      { "type": "bundled", "id": "stAdvertiseInterstitial", "weight": 1, "minBuffer": 30, "skipAfter": [6, 6] },
 
-      { "id": "derickFlier", "weight": 20, "maxBuffer": 15, "skipAfter": [15, 15], "platforms": ["android"] },
-      { "id": "fastPatch", "weight": 1, "maxBuffer": 15, "skipAfter": [15, 15], "platforms": ["android"] },
-      { "type": "bundled", "id": "stAdvertiseInterstitial", "weight": 20, "maxBuffer": 15, "skipAfter": [15, 15], "platforms": ["android"] },
-      { "type": "none", "weight": 59, "maxBuffer": 15, "platforms": ["android"] },
-
-      { "id": "derickFlier", "weight": 40, "skipAfter": [6, 6], "platforms": ["ios"] },
-      { "id": "fastPatch", "weight": 10, "skipAfter": [6, 6], "platforms": ["ios"] },
-      { "type": "bundled", "id": "stAdvertiseInterstitial", "weight": 50, "skipAfter": [6, 6], "platforms": ["ios"] }
+      { "id": "derickFlier", "weight": 20, "maxBuffer": 15, "skipAfter": [15, 15] },
+      { "id": "fastPatch", "weight": 1, "maxBuffer": 15, "skipAfter": [15, 15] },
+      { "type": "bundled", "id": "stAdvertiseInterstitial", "weight": 20, "maxBuffer": 15, "skipAfter": [15, 15] },
+      { "type": "none", "weight": 59, "maxBuffer": 15 }
     ],
     "secondaryInterstitialA": [
       { "id": "derickFlier", "weight": 29, "skipAfter": 6 },
@@ -33,11 +29,7 @@
       { "type": "none", "weight": 50 }
     ],
     "mrec": [
-      { "type": "admob", "weight": 100, "platforms": ["android"] },
-
-      { "id": "derickLeduke", "type": "image", "file": "derick_leduke_mrec.png", "link": "https://distrokid.com/hyperfollow/derickleduke/too-late-acoustic/", "weight": 50, "platforms": ["ios"] },
-      { "id": "bigCrumbs", "type": "image", "file": "bigcrumbs_mrec.png", "link": "https://www.youtube.com/@TheBigCrumbs", "weight": 0, "platforms": ["ios"] },
-      { "type": "bundled", "id": "stAdvertiseMrec", "weight": 50, "platforms": ["ios"] }
+      { "type": "admob", "weight": 100 }
     ],
     "rewarded": [
       { "type": "admob", "weight": 100 }
