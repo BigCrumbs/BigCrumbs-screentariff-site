@@ -1,5 +1,5 @@
 {
-  "version": 29,
+  "version": 30,
   "rules": { "noRepeatInBreak": true },
   "slotInfo": {
     "primaryInterstitial":    { "name": "Primary Interstitial", "skipChoices": { "15s": [6, 15], "30s+": [6, 15, 30] } },
@@ -8,25 +8,25 @@
   },
   "slots": {
     "primaryInterstitial": [
-      { "type": "admob", "weight": 97, "minBuffer": 30 },
-      { "id": "derickFlier", "type": "image", "file": "derickleduke_flier.png", "link": "https://beacons.ai/derickleduke", "weight": 1, "minBuffer": 30, "skipAfter": [6, 6] },
-      { "id": "fastPatch", "type": "image", "file": "fast_patch.jpg", "link": "https://www.thefastpatch.com", "weight": 1, "minBuffer": 30, "skipAfter": [6, 6] },
-      { "type": "bundled", "id": "stAdvertiseInterstitial", "weight": 1, "minBuffer": 30, "skipAfter": [6, 6] },
+      { "type": "admob", "weight": 100, "minBuffer": 30 },
+      { "id": "derickFlier", "type": "image", "file": "derickleduke_flier.png", "link": "https://beacons.ai/derickleduke", "weight": 0, "minBuffer": 30, "skipAfter": [6, 6] },
+      { "id": "fastPatch", "type": "image", "file": "fast_patch.jpg", "link": "https://www.thefastpatch.com", "weight": 0, "minBuffer": 30, "skipAfter": [6, 6] },
+      { "type": "bundled", "id": "stAdvertiseInterstitial", "weight": 0, "minBuffer": 30, "skipAfter": [6, 6] },
 
-      { "id": "derickFlier", "weight": 20, "maxBuffer": 15, "skipAfter": [15, 15] },
-      { "id": "fastPatch", "weight": 1, "maxBuffer": 15, "skipAfter": [15, 15] },
-      { "type": "bundled", "id": "stAdvertiseInterstitial", "weight": 20, "maxBuffer": 15, "skipAfter": [15, 15] },
-      { "type": "none", "weight": 59, "maxBuffer": 15 }
+      { "id": "derickFlier", "weight": 5, "maxBuffer": 15, "skipAfter": [15, 15] },
+      { "id": "fastPatch", "weight": 0, "maxBuffer": 15, "skipAfter": [15, 15] },
+      { "type": "bundled", "id": "stAdvertiseInterstitial", "weight": 5, "maxBuffer": 15, "skipAfter": [15, 15] },
+      { "type": "none", "weight": 90, "maxBuffer": 15 }
     ],
     "secondaryInterstitialA": [
-      { "id": "derickFlier", "weight": 29, "skipAfter": 6 },
-      { "id": "fastPatch", "weight": 1, "skipAfter": 6 },
+      { "id": "derickFlier", "weight": 30, "skipAfter": 6 },
+      { "id": "fastPatch", "weight": 0, "skipAfter": 6 },
       { "type": "bundled", "id": "stAdvertiseInterstitial", "weight": 30, "skipAfter": 6 },
       { "type": "none", "weight": 40 }
     ],
     "secondaryInterstitialB": [
-      { "type": "bundled", "id": "stAdvertiseInterstitial", "weight": 50, "skipAfter": 6 },
-      { "type": "none", "weight": 50 }
+      { "type": "bundled", "id": "stAdvertiseInterstitial", "weight": 5, "skipAfter": 6 },
+      { "type": "none", "weight": 95 }
     ],
     "mrec": [
       { "type": "admob", "weight": 100 }
