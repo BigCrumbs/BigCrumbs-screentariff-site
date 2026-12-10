@@ -1,5 +1,5 @@
 {
-  "version": 31,
+  "version": 32,
   "rules": { "noRepeatInBreak": true },
   "slotInfo": {
     "primaryInterstitial":    { "name": "Primary Interstitial", "skipChoices": { "15s": [6, 15], "30s+": [6, 15, 30] } },
@@ -29,7 +29,7 @@
       { "type": "admob", "weight": 100 }
     ],
     "rewarded": [
-      { "type": "admob", "weight": 100 }
+      { "type": "admob", "weight": 0 }
     ],
     "rewardedFallback": [
       { "type": "none", "weight": 100 }
