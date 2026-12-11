@@ -1,5 +1,5 @@
 {
-  "version": 33,
+  "version": 34,
   "rules": { "noRepeatInBreak": true },
   "slotInfo": {
     "primaryInterstitial":    { "name": "Primary Interstitial", "skipChoices": { "15s": [6, 15], "30s+": [6, 15, 30] } },
@@ -9,17 +9,14 @@
   "slots": {
     "primaryInterstitial": [
       { "type": "admob", "weight": 100, "minBuffer": 30 },
-      { "type": "bundled", "id": "stAdvertiseInterstitial", "weight": 0, "minBuffer": 30, "skipAfter": [6, 6] },
 
       { "type": "none", "weight": 100, "maxBuffer": 15 }
     ],
     "secondaryInterstitialA": [
-      { "type": "bundled", "id": "stAdvertiseInterstitial", "weight": 1, "skipAfter": 6 },
-      { "type": "none", "weight": 99 }
+      { "type": "none", "weight": 100 }
     ],
     "secondaryInterstitialB": [
-      { "type": "bundled", "id": "stAdvertiseInterstitial", "weight": 1, "skipAfter": 6 },
-      { "type": "none", "weight": 99 }
+      { "type": "none", "weight": 100 }
     ],
     "mrec": [
       { "type": "admob", "weight": 100 }
