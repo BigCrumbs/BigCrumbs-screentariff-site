@@ -1,5 +1,5 @@
 {
-  "version": 35,
+  "version": 36,
   "defaults": { "skipAfter": 6 },
   "rules": { "noRepeatInBreak": true },
   "slotInfo": {
@@ -9,13 +9,11 @@
   },
   "slots": {
     "primaryInterstitial": [
-      { "type": "bundled", "id": "stAdvertiseInterstitial", "weight": 100, "minBuffer": 30, "skipAfter": 6 },
+      { "type": "levelplay", "weight": 100, "minBuffer": 30 },
       { "type": "none", "weight": 100, "maxBuffer": 15 }
     ],
     "secondaryInterstitialA": [ { "type": "none", "weight": 100 } ],
     "secondaryInterstitialB": [ { "type": "none", "weight": 100 } ],
-    "mrec": [ { "type": "bundled", "id": "stAdvertiseMrec", "weight": 100 } ],
-    "rewarded": [ { "type": "none", "weight": 100 } ],
-    "rewardedFallback": [ { "type": "none", "weight": 100 } ]
+    "mrec": [ { "type": "levelplay", "weight": 100 } ]
   }
 }
