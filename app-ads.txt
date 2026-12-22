@@ -1,4 +1,12 @@
+OWNERDOMAIN=screentariff.com
+
+# Google AdMob
 google.com, pub-6383940773297684, DIRECT, f08c47fec0942fa0
+
+# ironSource Ads (LevelPlay)
+ironsrc.com, 712601, DIRECT
+
+# Unity Ads / LevelPlay
 playdigo.com, 1965, RESELLER
 pubnative.net, 1009458, RESELLER, d641df8625486a7b
 bold-win.com, 1189, RESELLER, 71746737d0bab951
